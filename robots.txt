@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://korea33559900-create.github.io/trinity-newyork-daegu/sitemap.xml
